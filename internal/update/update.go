@@ -1,4 +1,4 @@
-package update
+https://policies.google.com/privacy
 
 import (
 	"context"
